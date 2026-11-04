@@ -9,7 +9,7 @@ Versie in "Target" kopiëren
 (Zelf eens testen)
 
 Plakken in dit project - assets
-In index.html: vervang de versie nummers (niet onderaan!)
+In index.html: vervang de versie nummers op lijn 23 en 35
 Release notes aanvullen
 
 git add, commit, push
