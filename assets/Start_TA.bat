@@ -1,1 +1,1 @@
-java -jar TrainingAnalyser-v2026.06.jar
+java -jar TrainingAnalyser-v2026.07.jar
